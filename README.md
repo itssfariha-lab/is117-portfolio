@@ -25,3 +25,6 @@ I prefer **Layout B** because the project details and links are closer to the to
 
 ## AI transparency
 I provided project and career context and a prior plan. ChatGPT helped draft HTML, CSS, and build documentation. The student needs to verify content and functionality and request a real classmate review before treating these checks as complete.
+
+## Peer review update — December 3
+[Issue #8](https://github.com/itssfariha-lab/is117-portfolio/issues/8) confirms a classmate reviewed both layouts and preferred B. LinkedIn and device-specific checks remain outstanding.
