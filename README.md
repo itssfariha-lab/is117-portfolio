@@ -1,19 +1,27 @@
-# IS117 Professional Portfolio — Planning Repository
+# Tasnim Fariha — IS117 Professional Portfolio (Build A/B)
 
-This repository documents my plan for a professional portfolio as a Business and Information Systems student at NJIT interested in business analyst and business/technology internships. It is currently **in the planning stage**, not a completed or deployed website.
+I'm a Business and Information Systems student at NJIT interested in business analyst and business/technology internships. This portfolio shows my class projects, my individual role, and ways to see my code and résumé.
 
 ## Start here
-- [Portfolio plan](PORTFOLIO_PLAN.md) — two technical approaches, five user stories, features, design decisions, and planned acceptance checks
-- [Public résumé](RESUME.md) — address-free text résumé
-- [GitHub profile](https://github.com/itssfariha-lab)
-- [LinkedIn profile](https://www.linkedin.com/in/tasnim-fariha-238b56391/)
+- **[Layout A — introduction-first](index.html)** · intended live URL: https://itssfariha-lab.github.io/is117-portfolio/
+- **[Layout B — project-first](layout-b.html)** · intended live URL: https://itssfariha-lab.github.io/is117-portfolio/layout-b.html
+- **[Build A/B record — checks, issue response and choice](BUILD_AB.md)**
+- **[Web résumé](resume.html)** · [source résumé](RESUME.md)
+- **[Original portfolio plan](PORTFOLIO_PLAN.md)**
+- **[Peer feedback issues](https://github.com/itssfariha-lab/is117-portfolio/issues)**
 
-## Projects to feature
-- [VOID Brand Studio](https://github.com/itssfariha-lab/is117-brand-studio)
-- [IS117 Web Server](https://github.com/itssfariha-lab/is117-web-server)
-- [This portfolio project](https://github.com/itssfariha-lab/is117-portfolio) — planning stage
+## Featured projects
+- **[VOID Brand Studio / T-shirt repository](https://github.com/itssfariha-lab/is117-brand-studio)** — streetwear design and storefront
+- **[Morrow Beauty Studio group website](https://cf344.github.io/is117-group-business/)** · [group code](https://github.com/cf344/is117-group-business) — I worked on the confirmation experience, request ID and local storage, plus research/documentation
+- **[Portfolio source code](https://github.com/itssfariha-lab/is117-portfolio)** — Layout A/B build
 
-## Status and peer review
-This is the Review 2 — Plan — Portfolio checkpoint. The plan is documented; a live website, downloadable hosted résumé PDF, and actual mobile/keyboard tests remain pending. See [GitHub issues](https://github.com/itssfariha-lab/is117-portfolio/issues) for peer feedback and follow-up decisions. Planned acceptance checks are **not** completed test results.
+**Profiles:** [GitHub](https://github.com/itssfariha-lab) · [LinkedIn](https://www.linkedin.com/in/tasnim-fariha-238b56391/)
 
-AI assistance with drafting and organization is disclosed in the [portfolio plan](PORTFOLIO_PLAN.md).
+## Publishing
+To enable Pages: repository **Settings → Pages → Deploy from a branch → main → /(root) → Save**. Keep both HTML layouts on the deployed branch. Do not report the Pages links as confirmed live until checked.
+
+## Comparison
+I prefer **Layout B** because the project details and links are closer to the top. That's a design-based judgment; the independent classmate test and device check are still pending. See [BUILD_AB.md](BUILD_AB.md) for the full test checklist and issue-by-issue responses.
+
+## AI transparency
+I provided project and career context and a prior plan. ChatGPT helped draft HTML, CSS, and build documentation. The student needs to verify content and functionality and request a real classmate review before treating these checks as complete.
