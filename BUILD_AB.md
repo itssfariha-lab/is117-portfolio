@@ -48,15 +48,15 @@ Issues remain open until their reviewers actually retry. Commits for initial bui
 | Mobile CSS | Grid stacks under 800px | Columns stack under 800px | CSS inspection, *not device-tested* |
 | Keyboard focus | :focus-visible styles | :focus-visible styles | CSS inspection, *not keyboard-tested* |
 | GitHub Pages deployed | Not verified | Not verified | Visit both URLs after settings |
-| Independent classmate task | Not yet performed | Not yet performed | Request same test for both |
+| Independent classmate task | Reviewed | Reviewed | Issue #8: projects, roles, résumé and repositories easy to locate; B preferred |
 
 ### Classmate test instructions (do not coach)
 Ask one classmate to use Layout A, then Layout B, and independently locate: **(1)** VOID project, **(2)** Morrow Beauty Studio, **(3)** what Tas personally built for the group, **(4)** résumé, **(5)** real LinkedIn and GitHub profiles, **(6)** the T-shirt/group/portfolio code repositories. Request they open each link. Have them try both on phone, keyboard if available, and record any failures. Do not say the reviewer completed these tasks until they do.
 
 **Fill in after actual review:**
-- Reviewer name / date: **Pending**
-- Layout A time / difficulties: **Pending**
-- Layout B time / difficulties: **Pending**
+- Reviewer name / date: [Issue #8](https://github.com/itssfariha-lab/is117-portfolio/issues/8), Dec 3, 2026; reviewer name not recorded here.
+- Layout A time / difficulties: No timing reported; projects, roles, résumé and repositories easy to locate.
+- Layout B time / difficulties: No timing reported; reviewer preferred quick links.
 - Phone / keyboard results: **Pending**
 - Issue links and specific fixes: **Pending**
 - Reviewer retry outcome: **Pending**
@@ -71,3 +71,6 @@ Keep a personal reflection in Canvas, not this public repo. Suggested topics: wh
 - **Thoughtful:** Contrasting layouts and documented choice.
 - **Checked:** Source-level checks recorded; independent user and device checks pending.
 - **Understood:** Decision, ownership and AI assistance explained here.
+
+## Independent peer review — December 3
+[Issue #8](https://github.com/itssfariha-lab/is117-portfolio/issues/8) reports both layouts reviewed, résumé, GitHub, repositories and group website opened successfully; LinkedIn destination not independently verified. Reviewer preferred B for quick links. No timing or device-specific results supplied. Accept clearer profile placement in A (add navigation links); investigate LinkedIn separately; defer live T-shirt link until verified and hosted PDF until ready (HTML print option exists). Request retry before closing. B remains preferred, now supported by reviewer feedback.
