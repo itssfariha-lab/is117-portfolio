@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Selected web projects and contributions by Tasnim Fariha, a Business and Information Systems student at NJIT.">
-<title>Tasnim Fariha | Selected Work</title>
+<title>Tasnim Fariha | Project Showcase</title>
 <style>
 :root {
   color-scheme: light;
@@ -30,15 +30,10 @@ nav, .links { gap: .55rem 1.3rem; }
 nav a, .links a { font-size: .9rem; font-weight: 650; }
 nav a { padding-block: .25rem; text-decoration: none; }
 nav a:hover, .brand:hover { text-decoration: underline; }
-.work { padding-block: clamp(1.6rem, 4vw, 3.2rem) clamp(2.5rem, 6vw, 5rem); }
 .kicker { margin: 0; font-size: .75rem; font-weight: 750; text-transform: uppercase; letter-spacing: .12em; }
-.work > .kicker { color: var(--accent); }
 h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 400; line-height: 1.02; letter-spacing: -.045em; }
 h1 { font-size: clamp(3.05rem, 7vw, 6.1rem); margin: .23em 0 .3em; }
 h2 { font-size: clamp(2.3rem, 4vw, 3.8rem); }
-.supporting h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
-.projects { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 1rem; align-items: stretch; }
-.supporting { display: grid; gap: 1rem; }
 .card { overflow: hidden; border: 1px solid var(--line); border-radius: 1.15rem; background: #fffdf9; }
 .card-body { padding: clamp(1.15rem, 3vw, 2rem); }
 .card .kicker { color: var(--accent); margin-bottom: .55rem; }
@@ -62,14 +57,63 @@ h2 { font-size: clamp(2.3rem, 4vw, 3.8rem); }
 .featured .pills li { border-color: #926c90; }
 .button { display: inline-block; margin-top: .35rem; padding: .62rem 1rem; border-radius: 999px; background: #f4cce5; color: #2c1b30; font-weight: 750; text-decoration: none; }
 .button:hover { background: #fff4fb; }
-.about { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.5rem 3rem; border-top: 1px solid var(--line); padding-block: clamp(2rem, 5vw, 4rem); }
-.about .kicker { color: var(--accent); margin-bottom: .6rem; }
-.about p:first-child { margin-top: 0; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
 @media (max-width: 700px) {
-  .projects, .about { grid-template-columns: 1fr; }
   .cover { height: clamp(140px, 44vw, 220px); }
 }
+
+[hidden] { display: none !important; }
+.showcase { padding-block: clamp(1.2rem, 3vw, 2.7rem) 2.5rem; }
+.slide-menu { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1rem; }
+.slide-menu a { padding: .56rem .95rem; border: 1px solid var(--line); border-radius: 999px; font-size: .85rem; font-weight: 700; text-decoration: none; }
+.slide-menu a:hover { background: #eee0ed; }
+.slide-menu a[aria-selected="true"] { background: #35203e; color: #fff7fc; border-color: #35203e; }
+.slides { display: grid; gap: 1rem; }
+.slide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 470px; overflow: hidden; border-radius: 1.3rem; }
+.slide > .card-body, .intro-copy { align-self: center; padding: clamp(1.4rem, 4vw, 3.5rem); }
+.slide h2 { font-size: clamp(2.6rem, 5vw, 4.6rem); }
+.slide .links { margin-top: 1.3rem; }
+.intro { background: #30203b; color: #fff9f4; }
+.intro-copy .kicker { color: #efc6e6; }
+.intro h1 { margin: .27em 0; font-size: clamp(3.1rem, 6vw, 6rem); }
+.intro h1 span, .intro-art > span span { color: #f0a8d4; }
+.intro-copy > p:not(.kicker) { max-width: 39ch; color: #f1dfe9; }
+.intro-art { position: relative; display: grid; place-items: center; isolation: isolate; min-height: 250px; overflow: hidden; background: radial-gradient(ellipse at 52% 55%, #a9568b, #6d3c65 48%, #382342 83%); }
+.intro-art > span { font: italic 400 clamp(7rem, 18vw, 15rem)/1 Georgia, serif; letter-spacing: -.15em; padding-right: .16em; color: #fff1ed; text-shadow: 6px 12px 45px #30193499; }
+.orbit { position: absolute; z-index: -1; border: 1px solid #f9ced69c; border-radius: 50%; width: 75%; height: 61%; }
+.orbit-wide { transform: rotate(-31deg); }
+.orbit-tilted { transform: rotate(27deg); }
+.slide .cover { height: auto; min-height: 330px; border: 0; }
+.slide .cover span { font-size: clamp(5rem, 13vw, 10rem); }
+.slide .cover img { right: 5%; width: 43%; }
+.morrow-art, .portfolio-art { display: grid; place-items: center; min-height: 260px; padding: 1.35rem; }
+.morrow-art { background: radial-gradient(circle at 25% 15%, #ecc7ae, transparent 65%), #bb7f76; }
+.booking-art { display: grid; gap: 1rem; width: min(83%, 390px); padding: clamp(1.3rem, 4vw, 3rem); transform: rotate(-5deg); border-radius: 1.1rem; background: #fff2df; box-shadow: 0 22px 40px #47252950; color: #502a35; }
+.booking-art strong { font: 400 clamp(2rem, 5vw, 4rem)/1 var(--serif); letter-spacing: -.06em; }
+.booking-art > span, .layout-art > span { font-size: .65rem; font-weight: 750; letter-spacing: .12em; }
+.booking-pill { justify-self: start; padding: .5rem .7rem; border: 1px solid currentColor; border-radius: 999px; }
+.portfolio-art { grid-template-columns: 1fr 1fr; gap: .8rem; align-content: center; background: radial-gradient(circle at 70% 20%, #e6b4d1, transparent 75%), #a283be; }
+.layout-art { width: min(100%, 205px); padding: clamp(.7rem, 2vw, 1.3rem); border-radius: .65rem; background: #fdf4eb; transform: rotate(-8deg) translateY(-1rem); box-shadow: 0 15px 32px #33203950; }
+.layout-art + .layout-art { color: #fdf4eb; background: #35203e; transform: rotate(8deg) translateY(1rem); }
+.layout-art strong { display: block; font: 400 clamp(2.8rem, 7vw, 6rem)/1.1 var(--serif); }
+.layout-art i { display: block; width: 85%; height: .24rem; margin-top: .55rem; border-radius: 99px; background: currentColor; opacity: .45; }
+.layout-art i:last-child { width: 60%; }
+.slide-controls { display: flex; justify-content: space-between; align-items: center; gap: .65rem; padding-top: 1rem; }
+.slide-controls button { min-height: 42px; padding: .48rem .76rem; border: 1px solid var(--line); border-radius: 99px; color: var(--ink); background: #fffdf9; font: 700 .86rem system-ui, sans-serif; cursor: pointer; }
+.slide-controls button:hover { background: #eee0ed; }
+.slide-controls button:focus-visible { outline: 3px solid #a25282; outline-offset: 4px; }
+.slide-count { font-size: .85rem; color: var(--muted); text-align: center; }
+.background { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.5rem 3rem; border-top: 1px solid var(--line); padding-block: clamp(2rem, 5vw, 4rem); }
+.background h2 { margin-top: .4rem; }
+.background p:first-child { margin-top: 0; }
+@media (max-width: 700px) {
+  .slide, .background { grid-template-columns: 1fr; }
+  .slide { min-height: auto; }
+  .slide .cover, .intro-art, .morrow-art, .portfolio-art { min-height: 200px; }
+  .slide-menu { gap: .35rem; }
+  .slide-menu a { padding-inline: .66rem; }
+}
+
 </style>
 </head>
 <body>
@@ -86,11 +130,23 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
   </div>
 </header>
 <main id="main" class="wrap">
-  <section class="work" id="projects" aria-labelledby="work-title">
-    <p class="kicker">Business &amp; Information Systems · NJIT</p>
-    <h1 id="work-title">Selected work</h1>
-    <div class="projects">
-      <article class="card featured">
+  <section class="showcase" id="projects" aria-label="About me and selected work">
+    <div class="slide-menu" aria-label="Portfolio slides">
+      <a href="#about">Intro</a>
+      <a href="#void">VOID Brand Studio</a>
+      <a href="#morrow">Morrow Beauty</a>
+      <a href="#portfolio">Career Portfolio</a>
+    </div>
+    <div class="slides"><article class="slide intro" id="about">
+  <div class="intro-copy">
+    <p class="kicker">NJIT · Business &amp; Information Systems</p>
+    <h1>Hi, I’m<br>Tasnim Fariha<span>.</span></h1>
+    <p>I’m a Business and Information Systems student interested in business analysis and building digital experiences that are easy to use.</p>
+    <div class="links"><a class="button" href="#void">Explore my work <span aria-hidden="true">→</span></a><a href="resume.html">View résumé ↗</a></div>
+  </div>
+  <div class="intro-art slide-art" aria-hidden="true"><div class="orbit orbit-wide"></div><div class="orbit orbit-tilted"></div><span>TF<span>.</span></span></div>
+</article>
+<article id="void" class="slide card featured">
         <div class="cover" aria-hidden="true">
           <span>VOID</span>
           <img src="https://itssfariha-lab.github.io/is117-brand-studio/assets/white-shirt.svg" alt="" width="320" height="320">
@@ -104,9 +160,8 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
           <ul class="pills" aria-label="Skills"><li>HTML</li><li>CSS</li><li>Visual identity</li></ul>
         </div>
       </article>
-      <div class="supporting">
-        <article class="card">
-          <div class="card-body">
+<article id="morrow" class="slide card">
+          <div class="slide-art morrow-art" aria-hidden="true"><div class="booking-art"><span>MORROW BEAUTY STUDIO</span><strong>Make time<br>for you.</strong><span class="booking-pill">Appointment request →</span></div></div><div class="card-body">
             <p class="kicker">Team project · Booking flow</p>
             <h2>Morrow Beauty Studio</h2>
             <p>A salon website with a demo appointment request flow.</p>
@@ -115,27 +170,114 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
             <div class="links"><a href="https://cf344.github.io/is117-group-business/">View live demo ↗</a><a href="https://github.com/cf344/is117-group-business">Group code ↗</a></div>
           </div>
         </article>
-        <article class="card">
-          <div class="card-body">
+<article id="portfolio" class="slide card">
+          <div class="slide-art portfolio-art" aria-hidden="true"><div class="layout-art"><span>LAYOUT A</span><strong>A</strong><i></i><i></i></div><div class="layout-art"><span>LAYOUT B</span><strong>B</strong><i></i><i></i></div></div><div class="card-body">
             <p class="kicker">Responsive design · Layout study</p>
             <h2>Career Portfolio</h2>
             <p><strong>My contribution.</strong> I planned the content and compared two responsive layouts to make my work easier for recruiters to find. AI assisted with drafting.</p>
             <ul class="pills" aria-label="Skills"><li>Semantic HTML</li><li>Responsive CSS</li></ul>
             <div class="links"><a href="layout-b.html">See alternate layout →</a><a href="build-record.html">Read build record →</a></div>
           </div>
-        </article>
-      </div>
+        </article></div>
+    <div class="slide-controls" hidden>
+      <button type="button" data-step="-1" aria-label="Previous slide">← <span>Previous</span></button>
+      <span class="slide-count" aria-live="polite"></span>
+      <button type="button" data-step="1" aria-label="Next slide"><span>Next</span> →</button>
     </div>
   </section>
-  <section id="about" class="about" aria-labelledby="about-title">
-    <div><p class="kicker">About me</p><h2 id="about-title">Hi, I’m Tasnim.</h2></div>
+  <section class="background" aria-labelledby="background-title">
+    <div><p class="kicker">Background</p><h2 id="background-title">From customer service to web projects</h2></div>
     <div>
-      <p>I study Business and Information Systems at the New Jersey Institute of Technology and earned an A.A. in Social Sciences from Brookdale Community College. I’m interested in business analysis and building digital experiences that are easy to use.</p>
+      <p>I earned an A.A. in Social Sciences from Brookdale Community College before studying Business and Information Systems at NJIT.</p>
       <p>My sales experience at Pearl &amp; Hoyt and earlier customer-service work taught me to listen closely, explain options clearly, and collaborate in fast-moving environments.</p>
       <div class="links"><a href="resume.html">Read my résumé →</a><a href="https://github.com/itssfariha-lab">GitHub profile ↗</a></div>
     </div>
   </section>
 </main>
 <footer class="wrap"><span>© 2026 Tasnim Fariha</span><a href="https://github.com/itssfariha-lab/is117-portfolio">Portfolio source ↗</a></footer>
+<script>
+const menu = document.querySelector('.slide-menu');
+const controls = document.querySelector('.slide-controls');
+const tabs = [...menu.querySelectorAll('a')];
+const panels = tabs.map(tab => document.querySelector(tab.hash));
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const counter = document.querySelector('.slide-count');
+let current = -1;
+let transition;
+
+menu.setAttribute('role', 'tablist');
+tabs.forEach((tab, index) => {
+  tab.id = 'slide-tab-' + index;
+  tab.setAttribute('role', 'tab');
+  tab.setAttribute('aria-controls', panels[index].id);
+  panels[index].setAttribute('role', 'tabpanel');
+  panels[index].setAttribute('aria-labelledby', tab.id);
+  panels[index].tabIndex = 0;
+});
+
+function indexFromHash() {
+  if (location.hash === '#projects') return 1;
+  return Math.max(0, tabs.findIndex(tab => tab.hash === location.hash));
+}
+
+function showSlide(index, animate = false, direction = index >= current ? 1 : -1) {
+  if (index === current) return;
+  transition?.cancel();
+  current = index;
+  tabs.forEach((tab, position) => {
+    const selected = position === index;
+    tab.setAttribute('aria-selected', selected);
+    tab.tabIndex = selected ? 0 : -1;
+    panels[position].hidden = !selected;
+  });
+  counter.textContent = (index + 1) + ' / ' + tabs.length + ' · ' + tabs[index].textContent;
+  if (animate && !reducedMotion.matches && panels[index].animate) {
+    transition = panels[index].animate([
+      { opacity: .35, transform: 'translateX(' + (direction * 18) + 'px)' },
+      { opacity: 1, transform: 'translateX(0)' }
+    ], { duration: 300, easing: 'cubic-bezier(.2,.7,.3,1)' });
+  }
+}
+
+function selectSlide(index, direction) {
+  if (location.hash !== tabs[index].hash) history.pushState(null, '', tabs[index].hash);
+  showSlide(index, true, direction);
+}
+
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (!link || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const index = link.hash === '#projects' ? 1 : tabs.findIndex(tab => tab.hash === link.hash);
+  if (index < 0) return;
+  event.preventDefault();
+  selectSlide(index);
+  if (!menu.contains(link)) tabs[index].focus();
+});
+
+menu.addEventListener('keydown', event => {
+  const destinations = {
+    ArrowLeft: (current - 1 + tabs.length) % tabs.length,
+    ArrowRight: (current + 1) % tabs.length,
+    Home: 0,
+    End: tabs.length - 1
+  };
+  if (!Object.hasOwn(destinations, event.key)) return;
+  event.preventDefault();
+  const index = destinations[event.key];
+  selectSlide(index);
+  tabs[index].focus();
+});
+
+controls.addEventListener('click', event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  const step = Number(button.dataset.step);
+  selectSlide((current + step + tabs.length) % tabs.length, step);
+});
+
+window.addEventListener('hashchange', () => showSlide(indexFromHash()));
+showSlide(indexFromHash());
+controls.hidden = false;
+</script>
 </body>
 </html>
