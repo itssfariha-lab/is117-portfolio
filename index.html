@@ -7,7 +7,7 @@
 <title>Tasnim Fariha | Project Showcase</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=Source+Sans+3:wght@400;500;600;700&amp;family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
 <style>
 :root {
   color-scheme: light;
@@ -16,9 +16,9 @@
   --muted: #675247;
   --line: #e1cbbd;
   --accent: #85452f;
-  --serif: 'Fraunces', Georgia, serif;
-  --sans: 'DM Sans', system-ui, sans-serif;
-  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --sans: 'Source Sans 3', system-ui, sans-serif;
+  --mono: 'Space Mono', ui-monospace, monospace;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--sans); }
@@ -30,13 +30,13 @@ a:focus-visible { outline: 3px solid #a55136; outline-offset: 5px; }
 .site-header { border-bottom: 1px solid var(--line); }
 .header-inner, nav, footer, .links { display: flex; align-items: center; flex-wrap: wrap; }
 .header-inner, footer { justify-content: space-between; gap: .7rem 2rem; padding-block: 1rem; }
-.brand { font: 600 1.35rem var(--serif); text-decoration: none; }
+.brand { font: 600 1.35rem var(--display); text-decoration: none; }
 nav, .links { gap: .55rem 1.3rem; }
 nav a, .links a { font-size: .9rem; font-weight: 650; }
 nav a { padding-block: .25rem; text-decoration: none; }
 nav a:hover, .brand:hover { text-decoration: underline; }
 .kicker { margin: 0; font: 600 .73rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .10em; }
-h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 500; line-height: 1.03; letter-spacing: -.045em; }
+h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 600; line-height: 1.03; letter-spacing: -.045em; }
 h1 { font-size: clamp(3.05rem, 7vw, 6.1rem); margin: .23em 0 .3em; }
 h2 { font-size: clamp(2.3rem, 4vw, 3.8rem); }
 .card { overflow: hidden; border: 1px solid var(--line); border-radius: 1.15rem; background: #fffaf1; }
@@ -67,28 +67,29 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
 .slide .links { margin-top: 1.3rem; }
 .intro { background: #6a3628; color: #fff7e9; }
 .intro-copy .kicker { color: #f8d7bd; }
-.intro h1 { margin: .27em 0; font-size: clamp(2.75rem, 5.6vw, 5.55rem); }
-.intro h1 span, .intro-art > span span { color: #f0b897; }
+.intro h1 { margin: .27em 0; font-size: clamp(2.65rem, 5.1vw, 5rem); }
+.intro h1 span { color: #f0b897; }
 .intro-copy > p:not(.kicker) { max-width: 39ch; color: #f8e3d3; }
 .intro-social { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; margin-top: 1.45rem; padding-top: .9rem; border-top: 1px solid #c08873; }
 .intro-social a { color: #fff7e9; font-size: .88rem; font-weight: 600; }
 .intro-social a:hover { color: #f4d2b6; }
 .intro-social a:focus-visible { outline-color: #f4d2b6; }
 .intro-art { position: relative; display: grid; place-items: center; isolation: isolate; min-height: 250px; overflow: hidden; background: radial-gradient(ellipse at 52% 55%, #c77757, #aa573e 48%, #743a2b 83%); }
-.intro-art > span { font: italic 400 clamp(7rem, 18vw, 15rem)/1 Georgia, serif; letter-spacing: -.15em; padding-right: .16em; color: #fff1dd; text-shadow: 6px 12px 45px #542b2099; }
-.orbit { position: absolute; z-index: -1; border: 1px solid #fbe5ce9c; border-radius: 50%; width: 75%; height: 61%; }
-.orbit-wide { transform: rotate(-31deg); }
-.orbit-tilted { transform: rotate(27deg); }
+.intro-doodle { display: block; width: min(78%, 340px); height: auto; margin: 1.2rem; color: #fff1dd; transform: rotate(-6deg); }
+.intro-doodle .accent { stroke: #f0b897; }
+@media (max-width: 700px) {
+  .intro-doodle { width: min(54%, 215px); }
+}
 .morrow-art, .portfolio-art { display: grid; place-items: center; min-height: 260px; padding: 1.35rem; }
 .morrow-art { background: radial-gradient(circle at 25% 15%, #ecc7ae, transparent 65%), #be8067; }
 .booking-art { display: grid; gap: 1rem; width: min(83%, 390px); padding: clamp(1.3rem, 4vw, 3rem); transform: rotate(-5deg); border-radius: 1.1rem; background: #fff2df; box-shadow: 0 22px 40px #5b302050; color: #593426; }
-.booking-art strong { font: 400 clamp(2rem, 5vw, 4rem)/1 var(--serif); letter-spacing: -.06em; }
+.booking-art strong { font: 400 clamp(2rem, 5vw, 4rem)/1 var(--display); letter-spacing: -.06em; }
 .booking-art > span, .layout-art > span { font-size: .65rem; font-weight: 750; letter-spacing: .12em; }
 .booking-pill { justify-self: start; padding: .5rem .7rem; border: 1px solid currentColor; border-radius: 999px; }
 .portfolio-art { grid-template-columns: 1fr 1fr; gap: .8rem; align-content: center; background: radial-gradient(circle at 70% 20%, #edc0a5, transparent 75%), #ba795b; }
 .layout-art { width: min(100%, 205px); padding: clamp(.7rem, 2vw, 1.3rem); border-radius: .65rem; background: #fdf4eb; transform: rotate(-8deg) translateY(-1rem); box-shadow: 0 15px 32px #60342250; }
 .layout-art + .layout-art { color: #fdf4eb; background: #8a432e; transform: rotate(8deg) translateY(1rem); }
-.layout-art strong { display: block; font: 400 clamp(2.8rem, 7vw, 6rem)/1.1 var(--serif); }
+.layout-art strong { display: block; font: 400 clamp(2.8rem, 7vw, 6rem)/1.1 var(--display); }
 .layout-art i { display: block; width: 85%; height: .24rem; margin-top: .55rem; border-radius: 99px; background: currentColor; opacity: .45; }
 .layout-art i:last-child { width: 60%; }
 .slide-controls { display: flex; justify-content: space-between; align-items: center; gap: .65rem; padding-top: 1rem; }
@@ -143,7 +144,15 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
       <a href="https://www.linkedin.com/in/tasnim-fariha-238b56391/">LinkedIn <span aria-hidden="true">↗</span></a>
     </div>
   </div>
-  <div class="intro-art slide-art" aria-hidden="true"><div class="orbit orbit-wide"></div><div class="orbit orbit-tilted"></div><span>TF<span>.</span></span></div>
+  <div class="intro-art slide-art" aria-hidden="true">
+    <svg class="intro-doodle" viewBox="0 0 320 320" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+      <path class="accent" d="M48 242C5 204 49 104 129 59c76-43 150-43 155 5 7 55-82 156-166 184-33 11-57 9-70-6z"/>
+      <path d="M111 277c37-40 50-91 49-153m-19 101c-25-6-47-27-55-56 28 5 53 19 58 43m9-48c24-3 46-21 61-44-27 1-49 14-59 33"/>
+      <path d="M160 124c-15 12-25 0-16-15-21 4-29-13-8-20-17-10-12-26 6-21-7-20 11-28 21-9 7-21 26-18 26 2 16-12 29 3 16 18 20 3 21 20 1 25 9 17-7 27-21 15-4 18-22 20-25 5z"/>
+      <path d="M164 104c-9-2-12-10-7-17 5-7 15-7 21-2 7 7 2 17-7 19m13 156c13-30 37-56 67-70m-46 44c-1-17 8-37 21-46 4 11-4 28-14 39m14-12c16 8 37 6 51-4-14-7-31-7-46-1"/>
+      <path class="accent" d="M71 66c3 10 7 14 18 16-11 3-15 7-18 18-2-11-7-15-17-18 10-2 15-6 17-16zm174 26c2 6 5 9 11 10-6 2-9 5-11 11-1-6-4-9-10-11 6-1 9-4 10-10zM60 130l7-6m184 116 8 5M111 47l3-7m109 237 6-10"/>
+    </svg>
+  </div>
 </article>
 <article id="void" class="slide card featured">
         <div class="cover"><img src="https://itssfariha-lab.github.io/is117-brand-studio/assets/void-clay.jpg" alt="Model wearing the Clay Tee from VOID’s classroom collection" width="840" height="1050"></div>
