@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Selected web projects and contributions by Tasnim Fariha, a Business and Information Systems student at NJIT.">
 <title>Tasnim Fariha | Project Showcase</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
 <style>
 :root {
   color-scheme: light;
@@ -13,10 +16,12 @@
   --muted: #675247;
   --line: #e1cbbd;
   --accent: #85452f;
-  --serif: Georgia, 'Times New Roman', serif;
+  --serif: 'Fraunces', Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--sans); }
 a { color: inherit; text-underline-offset: .25em; }
 a:focus-visible { outline: 3px solid #a55136; outline-offset: 5px; }
 .skip { position: absolute; left: 1rem; top: .5rem; z-index: 1; background: white; padding: .6rem 1rem; }
@@ -25,13 +30,13 @@ a:focus-visible { outline: 3px solid #a55136; outline-offset: 5px; }
 .site-header { border-bottom: 1px solid var(--line); }
 .header-inner, nav, footer, .links { display: flex; align-items: center; flex-wrap: wrap; }
 .header-inner, footer { justify-content: space-between; gap: .7rem 2rem; padding-block: 1rem; }
-.brand { font: bold 1.35rem var(--serif); text-decoration: none; }
+.brand { font: 600 1.35rem var(--serif); text-decoration: none; }
 nav, .links { gap: .55rem 1.3rem; }
 nav a, .links a { font-size: .9rem; font-weight: 650; }
 nav a { padding-block: .25rem; text-decoration: none; }
 nav a:hover, .brand:hover { text-decoration: underline; }
-.kicker { margin: 0; font-size: .75rem; font-weight: 750; text-transform: uppercase; letter-spacing: .12em; }
-h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 400; line-height: 1.02; letter-spacing: -.045em; }
+.kicker { margin: 0; font: 600 .73rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .10em; }
+h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 500; line-height: 1.03; letter-spacing: -.045em; }
 h1 { font-size: clamp(3.05rem, 7vw, 6.1rem); margin: .23em 0 .3em; }
 h2 { font-size: clamp(2.3rem, 4vw, 3.8rem); }
 .card { overflow: hidden; border: 1px solid var(--line); border-radius: 1.15rem; background: #fffaf1; }
@@ -62,9 +67,13 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
 .slide .links { margin-top: 1.3rem; }
 .intro { background: #6a3628; color: #fff7e9; }
 .intro-copy .kicker { color: #f8d7bd; }
-.intro h1 { margin: .27em 0; font-size: clamp(3.1rem, 6vw, 6rem); }
+.intro h1 { margin: .27em 0; font-size: clamp(2.75rem, 5.6vw, 5.55rem); }
 .intro h1 span, .intro-art > span span { color: #f0b897; }
 .intro-copy > p:not(.kicker) { max-width: 39ch; color: #f8e3d3; }
+.intro-social { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; margin-top: 1.45rem; padding-top: .9rem; border-top: 1px solid #c08873; }
+.intro-social a { color: #fff7e9; font-size: .88rem; font-weight: 600; }
+.intro-social a:hover { color: #f4d2b6; }
+.intro-social a:focus-visible { outline-color: #f4d2b6; }
 .intro-art { position: relative; display: grid; place-items: center; isolation: isolate; min-height: 250px; overflow: hidden; background: radial-gradient(ellipse at 52% 55%, #c77757, #aa573e 48%, #743a2b 83%); }
 .intro-art > span { font: italic 400 clamp(7rem, 18vw, 15rem)/1 Georgia, serif; letter-spacing: -.15em; padding-right: .16em; color: #fff1dd; text-shadow: 6px 12px 45px #542b2099; }
 .orbit { position: absolute; z-index: -1; border: 1px solid #fbe5ce9c; border-radius: 50%; width: 75%; height: 61%; }
@@ -83,7 +92,7 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
 .layout-art i { display: block; width: 85%; height: .24rem; margin-top: .55rem; border-radius: 99px; background: currentColor; opacity: .45; }
 .layout-art i:last-child { width: 60%; }
 .slide-controls { display: flex; justify-content: space-between; align-items: center; gap: .65rem; padding-top: 1rem; }
-.slide-controls button { min-height: 42px; padding: .48rem .76rem; border: 1px solid var(--line); border-radius: 99px; color: var(--ink); background: #fffaf1; font: 700 .86rem system-ui, sans-serif; cursor: pointer; }
+.slide-controls button { min-height: 42px; padding: .48rem .76rem; border: 1px solid var(--line); border-radius: 99px; color: var(--ink); background: #fffaf1; font: 700 .86rem var(--sans); cursor: pointer; }
 .slide-controls button:hover { background: #f5e3d4; }
 .slide-controls button:focus-visible { outline: 3px solid #a55136; outline-offset: 4px; }
 .slide-controls button[data-step="1"] { background: #8a432e; border-color: #8a432e; color: #fff8ed; }
@@ -129,6 +138,10 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
     <h1>Hi, I’m<br>Tasnim Fariha<span>.</span></h1>
     <p>I’m an NJIT Business and Information Systems student interested in business analysis. My projects show how I turn user needs into clearer websites and workflows.</p>
     <div class="links"><a class="button" href="#void">View projects <span aria-hidden="true">→</span></a><a href="resume.html">View résumé ↗</a></div>
+    <div class="intro-social" role="group" aria-label="Professional profiles">
+      <a href="https://github.com/itssfariha-lab">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/tasnim-fariha-238b56391/">LinkedIn <span aria-hidden="true">↗</span></a>
+    </div>
   </div>
   <div class="intro-art slide-art" aria-hidden="true"><div class="orbit orbit-wide"></div><div class="orbit orbit-tilted"></div><span>TF<span>.</span></span></div>
 </article>
