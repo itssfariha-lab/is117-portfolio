@@ -50,13 +50,13 @@ h2 { font-size: clamp(2.3rem, 4vw, 3.8rem); }
   display: grid;
   place-items: center;
   isolation: isolate;
-  height: clamp(150px, 23vw, 270px);
+  height: clamp(150px, 19vw, 220px);
   overflow: hidden;
   background: radial-gradient(ellipse at 55% 65%, #aa668a, transparent 62%), linear-gradient(140deg, #321e3d, #623857);
   border-bottom: 1px solid #865b7f;
 }
-.cover span { position: absolute; z-index: -1; color: #f2c7e1; font-size: clamp(5.3rem, 15vw, 12rem); font-weight: 850; letter-spacing: -.09em; line-height: 1; padding-right: .09em; }
-.cover img { width: auto; height: 80%; max-width: 74%; object-fit: contain; filter: drop-shadow(0 10px 16px #261129a0); transform: translate(32%, 6%) rotate(9deg); }
+.cover span { position: absolute; z-index: -1; color: #f2c7e1; font-size: clamp(5.3rem, 15vw, 12rem); font-weight: 850; letter-spacing: -.09em; line-height: 1; left: 9%; }
+.cover img { position: absolute; right: 8%; top: 10%; width: 39%; height: 80%; object-fit: contain; filter: drop-shadow(0 10px 16px #261129a0); transform: rotate(7deg); }
 .pills { display: flex; flex-wrap: wrap; gap: .35rem; padding: 0; margin: .9rem 0; list-style: none; }
 .pills li { padding: .16rem .58rem; border: 1px solid #dfd0db; border-radius: 999px; font-size: .76rem; }
 .featured .pills li { border-color: #926c90; }
@@ -99,9 +99,9 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
           <p class="kicker">Brand design &amp; web development</p>
           <h2>VOID Brand Studio</h2>
           <p>A streetwear storefront that treats a plain white tee as a canvas for personal expression.</p>
+          <a class="button" href="https://itssfariha-lab.github.io/is117-brand-studio/">Open live storefront ↗</a>
           <p><strong>My contribution.</strong> I developed the brand concept and built the storefront, using bold typography and contrast to bring the visual identity into the shopping experience.</p>
           <ul class="pills" aria-label="Skills"><li>HTML</li><li>CSS</li><li>Visual identity</li></ul>
-          <a class="button" href="https://itssfariha-lab.github.io/is117-brand-studio/">Open live storefront ↗</a>
         </div>
       </article>
       <div class="supporting">
