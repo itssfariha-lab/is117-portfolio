@@ -28,3 +28,8 @@ I provided project and career context and a prior plan. ChatGPT helped draft HTM
 
 ## Peer review update — December 3
 [Issue #8](https://github.com/itssfariha-lab/is117-portfolio/issues/8) confirms a classmate reviewed both layouts and preferred B. My subsequent manual tests passed all nine checks, including LinkedIn, phone readability and keyboard navigation. Reviewer retries remain pending.
+
+## Review 4 — Improve (December 7)
+- **[Direct Improve record for Canvas](https://itssfariha-lab.github.io/is117-portfolio/build-record.html#improve)** — includes both live versions, repository, Issue #8, the navigation fix, choice of Layout B, and the still-pending peer retry.
+- **Peer improvement:** Added GitHub and LinkedIn to Layout A's primary navigation ([fix commit acdc5ae](https://github.com/itssfariha-lab/is117-portfolio/commit/acdc5ae5e06a0cb325d7e19f981a960932bd37dd), refs #8).
+- **Evidence:** [Issue #8](https://github.com/itssfariha-lab/is117-portfolio/issues/8) contains the classmate's feedback and the request for a repeat test; their actual retry remains pending, so the record does not claim a pass.
