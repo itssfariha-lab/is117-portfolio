@@ -8,17 +8,17 @@
 <style>
 :root {
   color-scheme: light;
-  --paper: #faf6ef;
-  --ink: #26192a;
-  --muted: #615462;
-  --line: #dcd0d9;
-  --accent: #633756;
+  --paper: #fcf5e9;
+  --ink: #34231d;
+  --muted: #675247;
+  --line: #e1cbbd;
+  --accent: #85452f;
   --serif: Georgia, 'Times New Roman', serif;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
 a { color: inherit; text-underline-offset: .25em; }
-a:focus-visible { outline: 3px solid #a25282; outline-offset: 5px; }
+a:focus-visible { outline: 3px solid #a55136; outline-offset: 5px; }
 .skip { position: absolute; left: 1rem; top: .5rem; z-index: 1; background: white; padding: .6rem 1rem; }
 .skip:not(:focus) { clip-path: inset(50%); }
 .wrap { width: min(1160px, 100% - 2 * clamp(1rem, 4vw, 3rem)); margin-inline: auto; }
@@ -34,74 +34,60 @@ nav a:hover, .brand:hover { text-decoration: underline; }
 h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 400; line-height: 1.02; letter-spacing: -.045em; }
 h1 { font-size: clamp(3.05rem, 7vw, 6.1rem); margin: .23em 0 .3em; }
 h2 { font-size: clamp(2.3rem, 4vw, 3.8rem); }
-.card { overflow: hidden; border: 1px solid var(--line); border-radius: 1.15rem; background: #fffdf9; }
+.card { overflow: hidden; border: 1px solid var(--line); border-radius: 1.15rem; background: #fffaf1; }
 .card-body { padding: clamp(1.15rem, 3vw, 2rem); }
 .card .kicker { color: var(--accent); margin-bottom: .55rem; }
 .card p:not(.kicker) { margin: .65rem 0; color: var(--muted); }
-.featured { background: #2c1b30; border-color: #2c1b30; color: #fff8f3; }
-.featured .kicker, .featured p:not(.kicker) { color: #ecd5e7; }
-.cover {
-  position: relative;
-  display: grid;
-  place-items: center;
-  isolation: isolate;
-  height: clamp(150px, 19vw, 220px);
-  overflow: hidden;
-  background: radial-gradient(ellipse at 55% 65%, #aa668a, transparent 62%), linear-gradient(140deg, #321e3d, #623857);
-  border-bottom: 1px solid #865b7f;
-}
-.cover span { position: absolute; z-index: -1; color: #f2c7e1; font-size: clamp(5.3rem, 15vw, 12rem); font-weight: 850; letter-spacing: -.09em; line-height: 1; left: 9%; }
-.cover img { position: absolute; right: 8%; top: 10%; width: 39%; height: 80%; object-fit: contain; filter: drop-shadow(0 10px 16px #261129a0); transform: rotate(7deg); }
+.featured { background: #502c23; border-color: #502c23; color: #fff4e5; }
+.featured .kicker, .featured p:not(.kicker) { color: #f8dfcc; }
+.cover { position: relative; overflow: hidden; min-height: 330px; background: #aa735b; }
+.cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
 .pills { display: flex; flex-wrap: wrap; gap: .35rem; padding: 0; margin: .9rem 0; list-style: none; }
-.pills li { padding: .16rem .58rem; border: 1px solid #dfd0db; border-radius: 999px; font-size: .76rem; }
-.featured .pills li { border-color: #926c90; }
-.button { display: inline-block; margin-top: .35rem; padding: .62rem 1rem; border-radius: 999px; background: #f4cce5; color: #2c1b30; font-weight: 750; text-decoration: none; }
-.button:hover { background: #fff4fb; }
+.pills li { padding: .16rem .58rem; border: 1px solid #e1cbbd; border-radius: 999px; font-size: .76rem; }
+.featured .pills li { border-color: #b17c65; }
+.button { display: inline-block; margin-top: .35rem; padding: .62rem 1rem; border-radius: 999px; background: #f4d2b6; color: #502c23; font-weight: 750; text-decoration: none; }
+.button:hover { background: #ffebd7; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
-@media (max-width: 700px) {
-  .cover { height: clamp(140px, 44vw, 220px); }
-}
 
 [hidden] { display: none !important; }
 .showcase { padding-block: clamp(1.2rem, 3vw, 2.7rem) 2.5rem; }
 .slide-menu { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1rem; }
 .slide-menu a { padding: .56rem .95rem; border: 1px solid var(--line); border-radius: 999px; font-size: .85rem; font-weight: 700; text-decoration: none; }
-.slide-menu a:hover { background: #eee0ed; }
-.slide-menu a[aria-selected="true"] { background: #35203e; color: #fff7fc; border-color: #35203e; }
+.slide-menu a:hover { background: #f5e3d4; }
+.slide-menu a[aria-selected="true"] { background: #8a432e; color: #fff8ed; border-color: #8a432e; }
 .slides { display: grid; gap: 1rem; }
 .slide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 470px; overflow: hidden; border-radius: 1.3rem; }
 .slide > .card-body, .intro-copy { align-self: center; padding: clamp(1.4rem, 4vw, 3.5rem); }
 .slide h2 { font-size: clamp(2.6rem, 5vw, 4.6rem); }
 .slide .links { margin-top: 1.3rem; }
-.intro { background: #30203b; color: #fff9f4; }
-.intro-copy .kicker { color: #efc6e6; }
+.intro { background: #6a3628; color: #fff7e9; }
+.intro-copy .kicker { color: #f8d7bd; }
 .intro h1 { margin: .27em 0; font-size: clamp(3.1rem, 6vw, 6rem); }
-.intro h1 span, .intro-art > span span { color: #f0a8d4; }
-.intro-copy > p:not(.kicker) { max-width: 39ch; color: #f1dfe9; }
-.intro-art { position: relative; display: grid; place-items: center; isolation: isolate; min-height: 250px; overflow: hidden; background: radial-gradient(ellipse at 52% 55%, #a9568b, #6d3c65 48%, #382342 83%); }
-.intro-art > span { font: italic 400 clamp(7rem, 18vw, 15rem)/1 Georgia, serif; letter-spacing: -.15em; padding-right: .16em; color: #fff1ed; text-shadow: 6px 12px 45px #30193499; }
-.orbit { position: absolute; z-index: -1; border: 1px solid #f9ced69c; border-radius: 50%; width: 75%; height: 61%; }
+.intro h1 span, .intro-art > span span { color: #f0b897; }
+.intro-copy > p:not(.kicker) { max-width: 39ch; color: #f8e3d3; }
+.intro-art { position: relative; display: grid; place-items: center; isolation: isolate; min-height: 250px; overflow: hidden; background: radial-gradient(ellipse at 52% 55%, #c77757, #aa573e 48%, #743a2b 83%); }
+.intro-art > span { font: italic 400 clamp(7rem, 18vw, 15rem)/1 Georgia, serif; letter-spacing: -.15em; padding-right: .16em; color: #fff1dd; text-shadow: 6px 12px 45px #542b2099; }
+.orbit { position: absolute; z-index: -1; border: 1px solid #fbe5ce9c; border-radius: 50%; width: 75%; height: 61%; }
 .orbit-wide { transform: rotate(-31deg); }
 .orbit-tilted { transform: rotate(27deg); }
-.slide .cover { height: auto; min-height: 330px; border: 0; }
-.slide .cover span { font-size: clamp(5rem, 13vw, 10rem); }
-.slide .cover img { right: 5%; width: 43%; }
 .morrow-art, .portfolio-art { display: grid; place-items: center; min-height: 260px; padding: 1.35rem; }
-.morrow-art { background: radial-gradient(circle at 25% 15%, #ecc7ae, transparent 65%), #bb7f76; }
-.booking-art { display: grid; gap: 1rem; width: min(83%, 390px); padding: clamp(1.3rem, 4vw, 3rem); transform: rotate(-5deg); border-radius: 1.1rem; background: #fff2df; box-shadow: 0 22px 40px #47252950; color: #502a35; }
+.morrow-art { background: radial-gradient(circle at 25% 15%, #ecc7ae, transparent 65%), #be8067; }
+.booking-art { display: grid; gap: 1rem; width: min(83%, 390px); padding: clamp(1.3rem, 4vw, 3rem); transform: rotate(-5deg); border-radius: 1.1rem; background: #fff2df; box-shadow: 0 22px 40px #5b302050; color: #593426; }
 .booking-art strong { font: 400 clamp(2rem, 5vw, 4rem)/1 var(--serif); letter-spacing: -.06em; }
 .booking-art > span, .layout-art > span { font-size: .65rem; font-weight: 750; letter-spacing: .12em; }
 .booking-pill { justify-self: start; padding: .5rem .7rem; border: 1px solid currentColor; border-radius: 999px; }
-.portfolio-art { grid-template-columns: 1fr 1fr; gap: .8rem; align-content: center; background: radial-gradient(circle at 70% 20%, #e6b4d1, transparent 75%), #a283be; }
-.layout-art { width: min(100%, 205px); padding: clamp(.7rem, 2vw, 1.3rem); border-radius: .65rem; background: #fdf4eb; transform: rotate(-8deg) translateY(-1rem); box-shadow: 0 15px 32px #33203950; }
-.layout-art + .layout-art { color: #fdf4eb; background: #35203e; transform: rotate(8deg) translateY(1rem); }
+.portfolio-art { grid-template-columns: 1fr 1fr; gap: .8rem; align-content: center; background: radial-gradient(circle at 70% 20%, #edc0a5, transparent 75%), #ba795b; }
+.layout-art { width: min(100%, 205px); padding: clamp(.7rem, 2vw, 1.3rem); border-radius: .65rem; background: #fdf4eb; transform: rotate(-8deg) translateY(-1rem); box-shadow: 0 15px 32px #60342250; }
+.layout-art + .layout-art { color: #fdf4eb; background: #8a432e; transform: rotate(8deg) translateY(1rem); }
 .layout-art strong { display: block; font: 400 clamp(2.8rem, 7vw, 6rem)/1.1 var(--serif); }
 .layout-art i { display: block; width: 85%; height: .24rem; margin-top: .55rem; border-radius: 99px; background: currentColor; opacity: .45; }
 .layout-art i:last-child { width: 60%; }
 .slide-controls { display: flex; justify-content: space-between; align-items: center; gap: .65rem; padding-top: 1rem; }
-.slide-controls button { min-height: 42px; padding: .48rem .76rem; border: 1px solid var(--line); border-radius: 99px; color: var(--ink); background: #fffdf9; font: 700 .86rem system-ui, sans-serif; cursor: pointer; }
-.slide-controls button:hover { background: #eee0ed; }
-.slide-controls button:focus-visible { outline: 3px solid #a25282; outline-offset: 4px; }
+.slide-controls button { min-height: 42px; padding: .48rem .76rem; border: 1px solid var(--line); border-radius: 99px; color: var(--ink); background: #fffaf1; font: 700 .86rem system-ui, sans-serif; cursor: pointer; }
+.slide-controls button:hover { background: #f5e3d4; }
+.slide-controls button:focus-visible { outline: 3px solid #a55136; outline-offset: 4px; }
+.slide-controls button[data-step="1"] { background: #8a432e; border-color: #8a432e; color: #fff8ed; }
+.slide-controls button[data-step="1"]:hover { background: #6a3628; }
 .slide-count { font-size: .85rem; color: var(--muted); text-align: center; }
 .background { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.5rem 3rem; border-top: 1px solid var(--line); padding-block: clamp(2rem, 5vw, 4rem); }
 .background h2 { margin-top: .4rem; }
@@ -141,22 +127,19 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
   <div class="intro-copy">
     <p class="kicker">NJIT · Business &amp; Information Systems</p>
     <h1>Hi, I’m<br>Tasnim Fariha<span>.</span></h1>
-    <p>I’m a Business and Information Systems student interested in business analysis and building digital experiences that are easy to use.</p>
-    <div class="links"><a class="button" href="#void">Explore my work <span aria-hidden="true">→</span></a><a href="resume.html">View résumé ↗</a></div>
+    <p>I’m an NJIT Business and Information Systems student interested in business analysis. My projects show how I turn user needs into clearer websites and workflows.</p>
+    <div class="links"><a class="button" href="#void">View projects <span aria-hidden="true">→</span></a><a href="resume.html">View résumé ↗</a></div>
   </div>
   <div class="intro-art slide-art" aria-hidden="true"><div class="orbit orbit-wide"></div><div class="orbit orbit-tilted"></div><span>TF<span>.</span></span></div>
 </article>
 <article id="void" class="slide card featured">
-        <div class="cover" aria-hidden="true">
-          <span>VOID</span>
-          <img src="https://itssfariha-lab.github.io/is117-brand-studio/assets/white-shirt.svg" alt="" width="320" height="320">
-        </div>
+        <div class="cover"><img src="https://itssfariha-lab.github.io/is117-brand-studio/assets/void-clay.jpg" alt="Model wearing the Clay Tee from VOID’s classroom collection" width="840" height="1050"></div>
         <div class="card-body">
           <p class="kicker">Brand design &amp; web development</p>
           <h2>VOID Brand Studio</h2>
-          <p>A streetwear storefront that treats a plain white tee as a canvas for personal expression.</p>
+          <p>A classroom storefront with a three-shirt catalog, shopping bag, and simulated checkout.</p>
           <a class="button" href="https://itssfariha-lab.github.io/is117-brand-studio/build-a.html">Open live storefront ↗</a>
-          <p><strong>My contribution.</strong> I developed the brand concept and built the storefront, using bold typography and contrast to bring the visual identity into the shopping experience.</p>
+          <p><strong>My contribution.</strong> I developed the VOID brand concept and designed the storefront around a clear path from browsing to order confirmation.</p>
           <ul class="pills" aria-label="Skills"><li>HTML</li><li>CSS</li><li>Visual identity</li></ul>
         </div>
       </article>
@@ -164,8 +147,8 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
           <div class="slide-art morrow-art" aria-hidden="true"><div class="booking-art"><span>MORROW BEAUTY STUDIO</span><strong>Make time<br>for you.</strong><span class="booking-pill">Appointment request →</span></div></div><div class="card-body">
             <p class="kicker">Team project · Booking flow</p>
             <h2>Morrow Beauty Studio</h2>
-            <p>A salon website with a demo appointment request flow.</p>
-            <p><strong>My contribution.</strong> I researched booking features, documented the design, and built the confirmation page with unique request IDs and browser storage.</p>
+            <p>A salon website that lets visitors explore services and submit a demo appointment request.</p>
+            <p><strong>My contribution.</strong> I researched booking features, documented the design, and built the confirmation page. Each request gets a unique ID and is saved in the browser.</p>
             <ul class="pills" aria-label="Skills"><li>JavaScript</li><li>User flows</li><li>Research</li></ul>
             <div class="links"><a href="https://cf344.github.io/is117-group-business/">View live demo ↗</a><a href="https://github.com/cf344/is117-group-business">Group code ↗</a></div>
           </div>
@@ -174,7 +157,7 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85r
           <div class="slide-art portfolio-art" aria-hidden="true"><div class="layout-art"><span>LAYOUT A</span><strong>A</strong><i></i><i></i></div><div class="layout-art"><span>LAYOUT B</span><strong>B</strong><i></i><i></i></div></div><div class="card-body">
             <p class="kicker">Responsive design · Layout study</p>
             <h2>Career Portfolio</h2>
-            <p><strong>My contribution.</strong> I planned the content and compared two responsive layouts to make my work easier for recruiters to find. AI assisted with drafting.</p>
+            <p><strong>My contribution.</strong> I planned the content and compared two responsive layouts so recruiters could quickly find projects, individual contributions, and live demos. AI assisted with drafting.</p>
             <ul class="pills" aria-label="Skills"><li>Semantic HTML</li><li>Responsive CSS</li></ul>
             <div class="links"><a href="layout-b.html">See alternate layout →</a><a href="build-record.html">Read build record →</a></div>
           </div>
